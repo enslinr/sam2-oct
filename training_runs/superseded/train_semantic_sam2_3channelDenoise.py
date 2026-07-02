@@ -1030,25 +1030,25 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         nargs=3,
         default=[
-            Path(r"/path/to/datasets/OCT/Healthy/train/img_unchanged"),
-            Path(r"/path/to/datasets/OCT/Healthy/train/img_unchanged_bm3d/sigma0_1"),
-            Path(r"/path/to/datasets/OCT/Healthy/train/img_unchanged_bm3d/sigma0_2"),
+            Path("/path/to/datasets/OCT/Healthy/train/img_unchanged"),
+            Path("/path/to/datasets/OCT/Healthy/train/img_unchanged_bm3d/sigma0_1"),
+            Path("/path/to/datasets/OCT/Healthy/train/img_unchanged_bm3d/sigma0_2"),
         ],
         help="Three directories with matching training images (one per denoising variant).",
     )
-    parser.add_argument("--train-masks", type=Path, default=Path(r"/path/to/datasets/OCT/Healthy/train/mask_unchanged"), help="Directory with training masks.")
+    parser.add_argument("--train-masks", type=Path, default=Path("/path/to/datasets/OCT/Healthy/train/mask_unchanged"), help="Directory with training masks.")
     parser.add_argument(
         "--val-images",
         type=Path,
         nargs=3,
         default=[
-            Path(r"/path/to/datasets/OCT/Healthy/val/img_unchanged"),
-            Path(r"/path/to/datasets/OCT/Healthy/val/img_unchanged_bm3d/sigma0_1"),
-            Path(r"/path/to/datasets/OCT/Healthy/val/img_unchanged_bm3d/sigma0_2"),
+            Path("/path/to/datasets/OCT/Healthy/val/img_unchanged"),
+            Path("/path/to/datasets/OCT/Healthy/val/img_unchanged_bm3d/sigma0_1"),
+            Path("/path/to/datasets/OCT/Healthy/val/img_unchanged_bm3d/sigma0_2"),
         ],
         help="Three directories with matching validation images (one per denoising variant).",
     )
-    parser.add_argument("--val-masks", type=Path, default=Path(r"/path/to/datasets/OCT/Healthy/val/mask_unchanged"), help="Directory with validation masks.")
+    parser.add_argument("--val-masks", type=Path, default=Path("/path/to/datasets/OCT/Healthy/val/mask_unchanged"), help="Directory with validation masks.")
     parser.add_argument("--config-file", type=str, default="configs/sam2.1/sam2.1_hiera_b+.yaml", help="Hydra config name for the backbone (e.g. configs/sam2.1/sam2.1_hiera_b+.yaml).")
     parser.add_argument("--checkpoint", type=str, default=root_dir/"checkpoints/sam2.1_hiera_base_plus.pt", help="Optional checkpoint path to initialize the model.")
     # parser.add_argument("--checkpoint", type=str, default=root_dir/"semantic_sam2/training_checkpoints/FIE_best.pt", help="Optional checkpoint path to initialize the model.")

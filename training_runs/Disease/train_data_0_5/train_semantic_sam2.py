@@ -1165,7 +1165,7 @@ def main() -> None:
         pad_only=args.pad_only,
         pad_center=args.center_pad,
         fraction_data_to_include=args.fraction_data_to_include,
-        use_split=r"/path/to/datasets/OCT/processed_data/Disease/train/splits/similarity_split_A.txt"
+        use_split="/path/to/datasets/OCT/processed_data/Disease/train/splits/similarity_split_A.txt"
     )
     # train_dataset.configure_cropping(
     #     enabled=args.enable_cropping,

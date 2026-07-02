@@ -62,22 +62,22 @@ DATASET_CONFIGS = {
         "test_images": "Duke SD-OCT (DME)/manual1/test/img_unchanged",
         "test_masks": "Duke SD-OCT (DME)/manual1/test/mask_unchanged",
         "num_classes": 9,
-        "checkpoint_path": r"/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_DME_last.pt"
-        # "checkpoint_path": r"/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_DME_best.pt"
+        "checkpoint_path": "/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_DME_last.pt"
+        # "checkpoint_path": "/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_DME_best.pt"
     },
     "NR206": {
         "test_images": "NR206/test/img_unchanged",
         "test_masks": "NR206/test/mask_unchanged",
         "num_classes": 9,
-        "checkpoint_path": r"/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_NR206_last.pt"
-        # "checkpoint_path": r"/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_NR206_best.pt"
+        "checkpoint_path": "/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_NR206_last.pt"
+        # "checkpoint_path": "/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_NR206_best.pt"
     },
     "Glaucoma": {
         "test_images": "Glaucoma (Disease)/test/img_unchanged",
         "test_masks": "Glaucoma (Disease)/test/mask_unchanged",
         "num_classes": 11,
-        "checkpoint_path": r"/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_Glaucoma_last.pt"
-        # "checkpoint_path": r"/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_Glaucoma_best.pt"
+        "checkpoint_path": "/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_Glaucoma_last.pt"
+        # "checkpoint_path": "/path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_Glaucoma_best.pt"
     },
 }
 

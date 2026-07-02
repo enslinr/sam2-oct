@@ -943,7 +943,7 @@ def build_test_datasets(
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Evaluate combined Semantic SAM2 model on all test datasets.")
-    parser.add_argument("--checkpoint", type=str, default=r"/path/to/sam2-oct/checkpoints/trained_checkpoints/combined/last.pt",
+    parser.add_argument("--checkpoint", type=str, default="/path/to/sam2-oct/checkpoints/trained_checkpoints/combined/last.pt",
                         help="Path to the trained checkpoint .pt file.")
     parser.add_argument("--config-file", type=str, default="configs/sam2.1/sam2.1_hiera_b+.yaml",
                         help="Hydra config for the backbone.")

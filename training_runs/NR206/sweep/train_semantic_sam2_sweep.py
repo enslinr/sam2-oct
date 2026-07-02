@@ -53,10 +53,10 @@ if RUN_ON_CLUSTER:
     val_masks = str(Path("/path/to/datasets/OCT/2_processed_data/NR206/val/mask_unchanged"))
     freeze_image_encoder = False
 else:
-    train_images = str(Path(r"/path/to/datasets/OCT/2_processed_data/NR206/train/img_unchanged"))
-    train_masks = str(Path(r"/path/to/datasets/OCT/2_processed_data/NR206/train/mask_unchanged"))
-    val_images = str(Path(r"/path/to/datasets/OCT/2_processed_data/NR206/val/img_unchanged"))
-    val_masks = str(Path(r"/path/to/datasets/OCT/2_processed_data/NR206/val/mask_unchanged"))
+    train_images = str(Path("/path/to/datasets/OCT/2_processed_data/NR206/train/img_unchanged"))
+    train_masks = str(Path("/path/to/datasets/OCT/2_processed_data/NR206/train/mask_unchanged"))
+    val_images = str(Path("/path/to/datasets/OCT/2_processed_data/NR206/val/img_unchanged"))
+    val_masks = str(Path("/path/to/datasets/OCT/2_processed_data/NR206/val/mask_unchanged"))
     freeze_image_encoder = True
 
 
