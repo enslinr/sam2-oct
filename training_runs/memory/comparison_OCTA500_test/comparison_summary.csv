@@ -1,0 +1,5 @@
+Config,mIoU,mDice,Inter-slice Dice,Fragmentation,Boundary Jitter,Volumes,Slices
+ncond=1 ntot=1 (1GT+0pred),0.6683,0.7790,0.8666,6.64,3.01,5,2000
+ncond=1 ntot=7 (1GT+6pred),0.5965,0.6944,0.9095,3.26,1.94,5,2000
+ncond=0 ntot=7 (sliding),0.4392,0.5661,0.8805,4.75,2.72,5,2000
+ncond=0 ntot=1 (sliding),0.2019,0.2937,0.6849,32.75,9.04,5,2000

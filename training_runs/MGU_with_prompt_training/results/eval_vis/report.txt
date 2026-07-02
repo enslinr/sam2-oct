@@ -1,0 +1,81 @@
+========================================================================
+EVALUATION SUMMARY
+========================================================================
+
+  AUTO MODE:
+    mIoU:       0.7080
+    Pixel Acc:  0.9704
+    Per-class IoU:
+      class_0_iou: 0.9862
+      class_10_iou: 0.7031
+      class_1_iou: 0.6951
+      class_2_iou: 0.4812
+      class_3_iou: 0.5440
+      class_4_iou: 0.6152
+      class_5_iou: 0.6866
+      class_6_iou: 0.8338
+      class_7_iou: 0.7444
+      class_8_iou: 0.6781
+      class_9_iou: 0.8203
+
+  POINTS MODE:
+    mIoU:       0.7080
+    Pixel Acc:  0.9704
+    Per-class IoU:
+      class_0_iou: 0.9862
+      class_10_iou: 0.7031
+      class_1_iou: 0.6951
+      class_2_iou: 0.4812
+      class_3_iou: 0.5440
+      class_4_iou: 0.6152
+      class_5_iou: 0.6866
+      class_6_iou: 0.8338
+      class_7_iou: 0.7444
+      class_8_iou: 0.6781
+      class_9_iou: 0.8203
+
+  ROUGH_MASK MODE:
+    mIoU:       0.7695
+    Pixel Acc:  0.9802
+    Per-class IoU:
+      class_0_iou: 0.9925
+      class_10_iou: 0.8757
+      class_1_iou: 0.8016
+      class_2_iou: 0.6150
+      class_3_iou: 0.6208
+      class_4_iou: 0.6521
+      class_5_iou: 0.7120
+      class_6_iou: 0.8540
+      class_7_iou: 0.7750
+      class_8_iou: 0.7047
+      class_9_iou: 0.8606
+
+  BOTH MODE:
+    mIoU:       0.7694
+    Pixel Acc:  0.9802
+    Per-class IoU:
+      class_0_iou: 0.9925
+      class_10_iou: 0.8757
+      class_1_iou: 0.8016
+      class_2_iou: 0.6150
+      class_3_iou: 0.6208
+      class_4_iou: 0.6520
+      class_5_iou: 0.7120
+      class_6_iou: 0.8540
+      class_7_iou: 0.7751
+      class_8_iou: 0.7047
+      class_9_iou: 0.8606
+
+  IMPROVEMENT over auto:
+    points       +0.0000 mIoU
+    rough_mask   +0.0615 mIoU
+    both         +0.0615 mIoU
+
+  Per-sample improvement stats (N=48):
+    mean:   +0.0597
+    median: +0.0620
+    min:    +0.0258
+    max:    +0.0945
+    improved: 48/48
+    degraded: 0/48
+========================================================================

@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Per-class IoU comparison across memory configurations.}
+\label{tab:per-class-iou}
+\begin{tabular}{lcccccc}
+\toprule
+Configuration & Class 0 & Class 1 & Class 2 & Class 3 & Class 4 & Class 5 \\
+\midrule
+ncond=1 ntot=1 (1GT+0pred) & 0.9832 & 0.8574 & 0.5318 & 0.7568 & 0.7064 & 0.4888 \\
+ncond=1 ntot=7 (1GT+6pred) & 0.9764 & 0.8316 & 0.3505 & 0.7404 & 0.6357 & 0.4244 \\
+ncond=0 ntot=7 (sliding) & 0.9756 & 0.6182 & 0.2951 & 0.5744 & 0.3811 & 0.3270 \\
+ncond=0 ntot=1 (sliding) & 0.9716 & 0.2092 & 0.1688 & 0.2440 & 0.1626 & 0.2248 \\
+\bottomrule
+\end{tabular}
+\end{table}

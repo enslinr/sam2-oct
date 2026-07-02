@@ -1,0 +1,47 @@
+# --- Secrets / environment ---
+.env
+.env.*
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg*
+build/*
+_C.*
+.venv
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# --- Editor / OS / local config ---
+.DS_Store
+.vscode/
+CLAUDE.local.md
+
+# --- Model weights (base + trained) ---
+# Base SAM 2 weights: download via checkpoints/download_ckpts.sh
+# Trained thesis weights: not distributed in-repo (see README)
+*.pt
+*.pth
+*.ckpt
+checkpoints/*.pt
+demo/backend/checkpoints/*.pt
+
+# --- Experiment tracking / logs ---
+wandb/
+outputs/*
+*.log
+
+# --- Project run artifacts ---
+semantic_sam2_runs/*
+semantic_sam2/pred_cache/
+
+# --- Rendered OCT figures (regenerable, not redistributed) ---
+# Clinical OCT imagery is not published; the scripts regenerate these locally.
+training_runs/MGU_with_prompt_training/results/eval_vis/figures/
+training_runs/MGU_with_prompt_training/results/eval_vis_v0/figures/
+training_runs/MGU_with_prompt_training/results/custom_eval/
+training_runs/MGU_with_prompt_training/results/**/improvement_gallery.png
+training_runs/Combined/dataset_examples/
+report_data_generation/**/figures/
+report_data_generation/**/truck_*grid.png

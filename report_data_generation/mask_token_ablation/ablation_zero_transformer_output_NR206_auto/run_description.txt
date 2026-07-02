@@ -1,0 +1,37 @@
+Ablation:  zero_transformer_output
+Dataset:   NR206
+Mode:      auto
+Timestamp: 2026-05-11T14:48:41
+
+Intervention:
+  Install a forward hook on model.sam_mask_decoder.transformer that zeros hs[:, s+1+i, :] for each i in the group (s=1 if pred_obj_scores else 0). This wipes the transformer's per-token output before it reaches the hypernetwork MLPs but leaves MLP biases intact.
+
+Dataset configuration:
+  test_images:        /path/to/datasets/OCT/2_processed_data/NR206/test/img_unchanged
+  test_masks:         /path/to/datasets/OCT/2_processed_data/NR206/test/mask_unchanged
+  checkpoint:         /path/to/sam2-oct/checkpoints/trained_checkpoints/final_runs_NR206_last.pt
+  num_classes:        9
+  img_normalization:  imagenet
+  description:        Baseline NR206 checkpoint (9 classes); no prompt heads.
+
+Prompted-mode components loaded from checkpoint:
+  MultiChannelMaskEncoder:  False
+  ClassAwarePointEncoder:   False
+
+CLI args:
+  --batch-size: 2
+  --config-file: configs/sam2.1/sam2.1_hiera_b+.yaml
+  --dataset: NR206
+  --debug-logits: False
+  --debug-pixels-per-class: 3
+  --device: cuda
+  --ignore-index: -1
+  --max-neg-points: 1
+  --max-pos-points: 3
+  --modes: auto
+  --num-vis-samples: 4
+  --num-workers: 2
+  --output-dir: None
+  --point-jitter: 3
+  --roughness: medium
+  --seed: 42
