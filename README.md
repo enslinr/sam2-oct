@@ -132,10 +132,10 @@ If you use this work, please cite the thesis and the underlying SAM 2 paper.
 
 ```bibtex
 @mastersthesis{<citekey>,
-  title  = {<Thesis Title>},
-  author = {<Your Name>},
+  title  = {ADAPTING THE SEGMENT ANYTHINGMODEL (SAM) FOR RETINAL OCT LAYER SEGMENTATION},
+  author = {Enslin Roux},
   school = {University of the Witwatersrand},
-  year   = {<Year>},
+  year   = {2026},
 }
 
 @article{ravi2024sam2,
